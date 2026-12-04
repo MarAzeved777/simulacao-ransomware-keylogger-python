@@ -35,7 +35,14 @@ Foi uma forma de entender melhor como funciona o registro de informações digit
 - GitHub
 - Cryptography (Fernet)
 - requirements.txt
-  
+
+   ## Como executar
+
+Para usar os códigos, primeiro é preciso instalar a biblioteca:
+
+pip install -r requirements.txt
+
+Depois é só executar o arquivo Python que quiser testar.
 ## Segurança e prevenção
 
 Alguns cuidados que ajudam a evitar essas ameaças:
