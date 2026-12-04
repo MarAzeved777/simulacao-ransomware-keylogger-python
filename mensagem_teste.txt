@@ -1,0 +1,7 @@
+SIMULAÇÃO DE RANSOMWARE
+
+Este arquivo foi criado para o projeto da DIO.
+
+Ele representa uma mensagem que poderia aparecer depois de um ataque de ransomware.
+
+Os arquivos usados são apenas arquivos de teste. Para recuperá-los, utilize o programa `recuperar_arquivo.py` e a chave gerada durante o teste.
