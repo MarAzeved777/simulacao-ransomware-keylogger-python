@@ -52,3 +52,13 @@ Quero usar esse desafio para sair um pouco da teoria e começar a desenvolver co
 Vou registrar aqui os códigos, os testes e o que for aprendendo durante o desenvolvimento do projeto.
 
 **Importante:** todas as simulações serão feitas de forma controlada, utilizando dados fictícios e sem prejudicar outros sistemas ou usuários.
+
+## Testes realizados
+
+Consegui testar a parte de criptografia e recuperação usando o Google Colab.
+
+Primeiro, criei um arquivo de teste e fiz a criptografia dele. Depois utilizei a chave gerada para recuperar o conteúdo.
+
+O resultado foi positivo: consegui recuperar o texto original sem perder as informações.
+
+Os testes foram feitos com um arquivo fictício, apenas para estudar o funcionamento desse processo.
