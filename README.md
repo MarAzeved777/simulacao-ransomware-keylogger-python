@@ -8,13 +8,13 @@ Escolhi trabalhar com dois tipos de ameaças digitais: ransomware e keylogger. Q
 
 As atividades serão feitas com arquivos de teste e entradas simuladas, sem afetar dados de outras pessoas.
 
-## O que vou fazer
+## O que foi desenvolvido”
 
 ### Ransomware
 
-Vou criar uma simulação simples de criptografia de arquivos utilizando Python.
+Fiz uma simulação simples de criptografia de arquivos utilizando Python.
 
-Nessa parte, pretendo:
+Nessa parte:
 - Criar arquivos para teste.
 - Criptografar um arquivo fictício.
 - Salvar a chave utilizada na criptografia.
@@ -23,9 +23,9 @@ Nessa parte, pretendo:
 
 ### Keylogger
 
-Vou estudar como funciona um programa que registra informações digitadas pelo teclado.
+Estudei como funciona um programa que registra informações digitadas pelo teclado.
 
-Para essa demonstração, vou utilizar entradas simuladas, sem capturar o que outras pessoas digitam ou executar o programa escondido.
+Para essa demonstração, vou utilizei entradas simuladas, sem capturar o que outras pessoas digitam ou executar o programa escondido.
 
 Também quero entender como esse tipo de ameaça pode comprometer informações pessoais.
 
