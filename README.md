@@ -62,3 +62,11 @@ Primeiro, criei um arquivo de teste e fiz a criptografia dele. Depois utilizei a
 O resultado foi positivo: consegui recuperar o texto original sem perder as informações.
 
 Os testes foram feitos com um arquivo fictício, apenas para estudar o funcionamento desse processo.
+
+### Teste do keylogger simulado
+
+Fiz um teste pelo Google Colab para ver se o código estava funcionando. Digitei algumas palavras, como "pato" e "ratos", e depois digitei "sair" para encerrar.
+
+O programa salvou o que foi digitado no arquivo `entradas_teste.txt`. Depois abri o arquivo e confirmei que as palavras estavam lá.
+
+Foi uma simulação simples, com textos digitados manualmente. A ideia foi entender como funciona o registro de entradas, sem capturar teclas escondido ou monitorar outras pessoas.
