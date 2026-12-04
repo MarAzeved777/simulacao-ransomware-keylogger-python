@@ -1,4 +1,3 @@
-
 from pathlib import Path
 from cryptography.fernet import Fernet
 
@@ -12,9 +11,11 @@ chave = pasta / "chave.key"
 if not arquivo.exists():
     arquivo.write_text("Meu arquivo de teste para o projeto da DIO.")
 
-senha = Fernet.generate_key()
-chave.write_bytes(senha)
+if not chave.exists():
+    senha = Fernet.generate_key()
+    chave.write_bytes(senha)
 
+senha = chave.read_bytes()
 criptografia = Fernet(senha)
 
 texto = arquivo.read_bytes()
