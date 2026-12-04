@@ -1,24 +1,28 @@
 from pathlib import Path
 from cryptography.fernet import Fernet
 
-# Pasta exclusiva para os arquivos de teste
-PASTA = Path("arquivos_teste")
-PASTA.mkdir(exist_ok=True)
+# Pasta exclusiva para testes
+pasta = Path("arquivos_teste")
+pasta.mkdir(exist_ok=True)
 
-# Cria um arquivo fictício
-arquivo = PASTA / "documento_teste.txt"
+arquivo = pasta / "documento_teste.txt"
+arquivo_criptografado = pasta / "documento_teste.txt.enc"
+chave_arquivo = pasta / "chave.key"
 
-if not arquivo.exists():
-    arquivo.write_text("Este é um arquivo fictício para fins educacionais.")
+# Cria um documento fictício
+arquivo.write_text(
+    "Este é um documento fictício para simulação educacional."
+)
 
-# Gera uma chave de criptografia
+# Gera e salva a chave
 chave = Fernet.generate_key()
+chave_arquivo.write_bytes(chave)
+
+# Criptografa uma cópia do documento
 cipher = Fernet(chave)
-
-# Criptografa somente o arquivo de teste
 conteudo = arquivo.read_bytes()
-arquivo.write_bytes(cipher.encrypt(conteudo))
+arquivo_criptografado.write_bytes(cipher.encrypt(conteudo))
 
-print("Simulação concluída: arquivo de teste criptografado.")
-print("Guarde a chave para realizar a recuperação.")
-print(chave.decode())
+print("Simulação concluída!")
+print("Arquivo de teste criptografado.")
+print("Chave salva na pasta de testes.")
