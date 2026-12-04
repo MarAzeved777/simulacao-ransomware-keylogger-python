@@ -26,3 +26,5 @@ arquivo_criptografado.write_bytes(cipher.encrypt(conteudo))
 print("Simulação concluída!")
 print("Arquivo de teste criptografado.")
 print("Chave salva na pasta de testes.")
+
+print("Ambiente de teste controlado.")
