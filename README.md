@@ -1,29 +1,54 @@
-# Simulação Educacional de Ransomware e Keylogger com Python
+# Simulação de Ransomware e Keylogger com Python
 
 ## Sobre o projeto
 
-Este projeto tem como objetivo estudar o funcionamento de ameaças digitais, utilizando simulações controladas em Python.
+Esse projeto faz parte de um desafio da DIO que estou desenvolvendo para praticar Python e aprender mais sobre segurança da informação.
 
-Serão abordados dois conceitos principais:
+Escolhi trabalhar com dois tipos de ameaças digitais: ransomware e keylogger. Quero entender como funcionam, quais riscos podem trazer e como podemos nos proteger.
 
-- Ransomware: simulação de criptografia e recuperação de arquivos de teste.
-- Keylogger: demonstração controlada do registro de entradas simuladas.
+As atividades serão feitas com arquivos de teste e entradas simuladas, sem afetar dados de outras pessoas.
 
-O projeto também apresenta medidas de prevenção, identificação e proteção contra essas ameaças.
+## O que vou fazer
 
-## Objetivos
+### Ransomware
 
-- Compreender o funcionamento de ransomware e keyloggers.
-- Desenvolver simulações educacionais em Python.
-- Identificar riscos relacionados ao roubo e bloqueio de informações.
-- Apresentar estratégias de defesa e prevenção.
+Vou criar uma simulação simples de criptografia de arquivos utilizando Python.
 
-## Ambiente utilizado
+Nessa parte, pretendo:
+- Criar arquivos para teste.
+- Criptografar um arquivo fictício.
+- Salvar a chave utilizada na criptografia.
+- Criar outro script para recuperar o arquivo.
+- Demonstrar uma mensagem semelhante à utilizada em ataques de ransomware.
+
+### Keylogger
+
+Vou estudar como funciona um programa que registra informações digitadas pelo teclado.
+
+Para essa demonstração, vou utilizar entradas simuladas, sem capturar o que outras pessoas digitam ou executar o programa escondido.
+
+Também quero entender como esse tipo de ameaça pode comprometer informações pessoais.
+
+## Ferramentas utilizadas
 
 - Python
 - GitHub
-- Biblioteca Cryptography
+- Biblioteca Cryptography (Fernet)
 
-## Segurança
+## Segurança e prevenção
 
-Todas as atividades serão realizadas em ambiente controlado, utilizando dados fictícios e sem capturar informações de terceiros.
+Além das simulações, vou pesquisar algumas maneiras de evitar esse tipo de ameaça, como:
+
+- Utilizar antivírus atualizado.
+- Manter o firewall ativado.
+- Evitar arquivos e links suspeitos.
+- Fazer cópias de segurança dos arquivos.
+- Utilizar ambientes isolados para testes.
+
+## Objetivo
+
+Quero usar esse desafio para sair um pouco da teoria e começar a desenvolver coisas na prática.
+
+Vou registrar aqui os códigos, os testes e o que for aprendendo durante o desenvolvimento do projeto.
+
+**Importante:** todas as simulações serão feitas de forma controlada, utilizando dados fictícios e sem prejudicar outros sistemas ou usuários.
