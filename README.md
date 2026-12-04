@@ -35,15 +35,15 @@ Também quero entender como esse tipo de ameaça pode comprometer informações 
 - GitHub
 - Biblioteca Cryptography (Fernet)
 
-## Segurança e prevenção
+Segurança e prevenção
+Além de fazer os testes, também pesquisei algumas formas de se proteger dessas ameaças.
 
-Além das simulações, vou pesquisar algumas maneiras de evitar esse tipo de ameaça, como:
-
-- Utilizar antivírus atualizado.
+Alguns cuidados importantes são:
+- Manter o antivírus atualizado.
+- Não abrir arquivos ou links suspeitos.
 - Manter o firewall ativado.
-- Evitar arquivos e links suspeitos.
-- Fazer cópias de segurança dos arquivos.
-- Utilizar ambientes isolados para testes.
+- Fazer backup dos arquivos importantes.
+- Usar ambientes separados para testar programas.
 
 ## Objetivo
 
