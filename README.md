@@ -34,7 +34,8 @@ Foi uma forma de entender melhor como funciona o registro de informações digit
 - Python
 - GitHub
 - Cryptography (Fernet)
-
+- requirements.txt
+  
 ## Segurança e prevenção
 
 Alguns cuidados que ajudam a evitar essas ameaças:
