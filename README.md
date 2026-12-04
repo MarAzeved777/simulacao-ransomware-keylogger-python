@@ -2,71 +2,63 @@
 
 ## Sobre o projeto
 
-Esse projeto faz parte de um desafio da DIO que estou desenvolvendo para praticar Python e aprender mais sobre segurança da informação.
+Esse projeto faz parte de um desafio da DIO que estou fazendo para praticar Python e aprender mais sobre segurança da informação.
 
-Escolhi trabalhar com dois tipos de ameaças digitais: ransomware e keylogger. Quero entender como funcionam, quais riscos podem trazer e como podemos nos proteger.
+Escolhi ransomware e keylogger para estudar porque queria entender melhor como funcionam esses tipos de ameaça e o que eles podem causar.
 
-As atividades serão feitas com arquivos de teste e entradas simuladas, sem afetar dados de outras pessoas.
+Os testes foram feitos com arquivos fictícios e textos digitados manualmente.
 
-## O que foi desenvolvido”
+## O que foi feito
 
 ### Ransomware
 
-Fiz uma simulação simples de criptografia de arquivos utilizando Python.
+Fiz um código em Python para testar a criptografia de um arquivo.
 
-Nessa parte:
-- Criar arquivos para teste.
-- Criptografar um arquivo fictício.
-- Salvar a chave utilizada na criptografia.
-- Criar outro script para recuperar o arquivo.
-- Demonstrar uma mensagem semelhante à utilizada em ataques de ransomware.
+Consegui:
+- Criar um arquivo de teste.
+- Criptografar o arquivo.
+- Salvar a chave utilizada.
+- Criar um segundo código para recuperar o arquivo.
+- Criar uma mensagem simulando um aviso de ransomware.
 
 ### Keylogger
 
-Estudei como funciona um programa que registra informações digitadas pelo teclado.
+Fiz uma simulação para registrar textos digitados.
 
-Para essa demonstração, vou utilizei entradas simuladas, sem capturar o que outras pessoas digitam ou executar o programa escondido.
+O programa recebe as palavras que digito, guarda em uma lista e depois salva tudo em um arquivo de texto.
 
-Também quero entender como esse tipo de ameaça pode comprometer informações pessoais.
+Foi uma forma de entender melhor como funciona o registro de informações digitadas, mas sem fazer captura escondida do teclado.
 
 ## Ferramentas utilizadas
 
 - Python
 - GitHub
-- Biblioteca Cryptography (Fernet)
+- Cryptography (Fernet)
 
-Segurança e prevenção
-Além de fazer os testes, também pesquisei algumas formas de se proteger dessas ameaças.
+## Segurança e prevenção
 
-Alguns cuidados importantes são:
+Alguns cuidados que ajudam a evitar essas ameaças:
+
 - Manter o antivírus atualizado.
 - Não abrir arquivos ou links suspeitos.
-- Manter o firewall ativado.
-- Fazer backup dos arquivos importantes.
-- Usar ambientes separados para testar programas.
+- Deixar o firewall ativado.
+- Fazer backup dos arquivos.
+- Ter cuidado ao executar programas desconhecidos.
 
 ## Objetivo
 
-Quero usar esse desafio para sair um pouco da teoria e começar a desenvolver coisas na prática.
+Quis usar esse desafio para praticar um pouco do que estou aprendendo e começar a mexer mais com Python.
 
-Vou registrar aqui os códigos, os testes e o que for aprendendo durante o desenvolvimento do projeto.
-
-**Importante:** todas as simulações serão feitas de forma controlada, utilizando dados fictícios e sem prejudicar outros sistemas ou usuários.
+Ainda estou no começo, então foi uma oportunidade de aprender criando os códigos e testando cada parte.
 
 ## Testes realizados
 
-Consegui testar a parte de criptografia e recuperação usando o Google Colab.
+Usei o Google Colab para testar os códigos.
 
-Primeiro, criei um arquivo de teste e fiz a criptografia dele. Depois utilizei a chave gerada para recuperar o conteúdo.
+No ransomware, criei um arquivo fictício, fiz a criptografia e depois usei a chave salva para recuperar o conteúdo. O texto voltou normalmente.
 
-O resultado foi positivo: consegui recuperar o texto original sem perder as informações.
+No keylogger, digitei algumas palavras, como "pato" e "ratos", e depois usei a palavra "sair" para encerrar o programa.
 
-Os testes foram feitos com um arquivo fictício, apenas para estudar o funcionamento desse processo.
+Depois abri o arquivo `entradas_teste.txt` e conferi se as palavras tinham sido salvas. Estavam lá.
 
-### Teste do keylogger simulado
-
-Fiz um teste pelo Google Colab para ver se o código estava funcionando. Digitei algumas palavras, como "pato" e "ratos", e depois digitei "sair" para encerrar.
-
-O programa salvou o que foi digitado no arquivo `entradas_teste.txt`. Depois abri o arquivo e confirmei que as palavras estavam lá.
-
-Foi uma simulação simples, com textos digitados manualmente. A ideia foi entender como funciona o registro de entradas, sem capturar teclas escondido ou monitorar outras pessoas.
+Todos os testes foram feitos com dados fictícios e de forma controlada.
