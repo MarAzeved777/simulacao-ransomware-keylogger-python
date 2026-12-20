@@ -2,98 +2,196 @@
 
 ## Sobre o projeto
 
-Esse projeto faz parte de um desafio da DIO. A ideia foi colocar em prática um pouco do que estou aprendendo sobre Python e segurança da informação.
+Este projeto foi desenvolvido como parte de um desafio da Digital Innovation One (DIO), com o objetivo de praticar conceitos de Python e segurança da informação.
 
-Escolhi trabalhar com ransomware e keylogger porque queria entender melhor como essas ameaças funcionam e quais problemas podem causar.
+A proposta foi estudar, de forma controlada e educativa, o funcionamento básico de duas ameaças digitais: ransomware e keylogger.
 
-Fiz os testes usando arquivos fictícios e textos digitados por mim, sem mexer em arquivos pessoais.
+Todos os testes foram realizados utilizando arquivos fictícios e textos digitados manualmente, sem comprometer arquivos pessoais ou informações de terceiros.
 
-## O que eu fiz
+## Ambiente de desenvolvimento
 
-### Ransomware
+Os testes foram realizados inicialmente no Google Colab e posteriormente reproduzidos no Windows.
 
-Fiz um código em Python para simular a criptografia de um arquivo.
+**Ambiente utilizado nos testes do Windows:**
 
-Durante os testes, criei um arquivo, criptografei uma cópia dele e depois consegui recuperar o conteúdo usando a chave salva.
+- Sistema operacional: Windows
+- Terminal: Windows PowerShell 5.1
+- Linguagem: Python 3.13.17
+- Biblioteca de criptografia: Cryptography 51.0.1
+- Controle de versão: Git
+- Repositório: GitHub
 
-Também criei uma mensagem para representar o aviso que poderia aparecer em uma situação de ransomware.
+## O que foi desenvolvido
 
-O arquivo original foi mantido durante todo o teste.
+### 1. Simulação de Ransomware
 
-### Keylogger
+Foi desenvolvido um script em Python utilizando a biblioteca Cryptography, com o recurso Fernet, para simular a criptografia de arquivos.
 
-Nessa parte, fiz uma simulação de registro de textos digitados.
+Durante os testes:
 
-O programa pede que eu digite algumas palavras, guarda essas informações e depois salva tudo em um arquivo de texto.
+- Foi utilizado um arquivo fictício como conteúdo de teste.
+- O programa realizou a criptografia de uma cópia do arquivo.
+- Uma chave de criptografia foi gerada e utilizada no processo.
+- Foi desenvolvido um segundo script para recuperar o conteúdo.
+- O arquivo original foi preservado durante a simulação.
 
-Não fiz captura escondida do teclado. Digitei os textos manualmente para testar como funciona esse tipo de registro.
+A recuperação foi validada por meio da comparação dos hashes SHA-256 do arquivo original e do arquivo recuperado.
 
-## Arquivos do projeto
+**Resultado:** os hashes apresentaram correspondência (`True`), confirmando que o conteúdo foi recuperado corretamente.
 
-- `ransomware_simulado.py`: código usado na simulação de criptografia.
-- `recuperar_arquivo.py`: código usado para recuperar o arquivo.
-- `keylogger_simulado.py`: simulação de registro de textos digitados.
-- `mensagem_teste.txt`: mensagem criada para o teste.
-- `requirements.txt`: arquivo com a biblioteca necessária para o projeto.
+### 2. Simulação de Keylogger
 
-## Ferramentas utilizadas
+Foi desenvolvido um programa em Python para demonstrar o registro de textos digitados manualmente pelo usuário.
 
-- Python
-- GitHub
-- Google Colab
-- Cryptography (Fernet)
+Durante a execução:
 
-## Como executar
+- O programa solicita a entrada de textos pelo terminal.
+- As entradas são armazenadas durante a execução.
+- O comando `sair` encerra a simulação.
+- Os textos registrados são salvos em um arquivo chamado `entradas_teste.txt`.
 
-Primeiro, instale a biblioteca utilizada:
+Não foi realizada captura oculta do teclado ou monitoramento de outras atividades do computador.
 
-```bash
-pip install -r requirements.txt
+## Estrutura do projeto
+
+```text
+simulacao-ransomware-keylogger-python/
+│
+├── ransomware_simulado.py
+├── recuperar_arquivo.py
+├── keylogger_simulado.py
+├── mensagem_teste.txt
+├── requirements.txt
+├── README.md
+│
+└── evidencias/
+    ├── 01_clonagem.png
+    ├── 02_python_instalado.png
+    ├── 03_ambiente_virtual.png
+    ├── 04_dependencias.png
+    ├── 05_criptografia.png
+    ├── 06_recuperacao.png
+    └── 07_keylogger.png
 ```
 
-Depois, abra o terminal na pasta do projeto e execute o arquivo que deseja testar.
+Os arquivos gerados durante a execução, como chaves, arquivos criptografados e registros de teste, não fazem parte dos arquivos permanentes do repositório.
 
-Para fazer a criptografia:
+## Como executar no Windows
 
-```bash
-python ransomware_simulado.py
+### 1. Clonar o repositório
+
+Abra o PowerShell e execute:
+
+```powershell
+git clone https://github.com/MarAzeved777/simulacao-ransomware-keylogger-python.git
+
+cd simulacao-ransomware-keylogger-python
 ```
 
-Para recuperar o arquivo:
+### 2. Criar o ambiente virtual
 
-```bash
-python recuperar_arquivo.py
+```powershell
+python -m venv venv
 ```
 
-Para testar o registro de textos:
+Ativar o ambiente:
 
-```bash
-python keylogger_simulado.py
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+.\venv\Scripts\Activate.ps1
 ```
 
-Nesse último teste, digite algumas palavras e escreva `sair` para encerrar.
+### 3. Instalar as dependências
 
-## Segurança e prevenção
+```powershell
+python -m pip install -r requirements.txt
+```
 
-Também pesquisei alguns cuidados que ajudam a evitar esse tipo de ameaça:
+### 4. Executar a simulação de ransomware
 
-- Manter o antivírus atualizado.
-- Evitar abrir links e arquivos suspeitos.
-- Manter o firewall ativado.
-- Fazer backup dos arquivos importantes.
-- Ter cuidado ao executar programas desconhecidos.
+```powershell
+python .\ransomware_simulado.py
+```
+
+### 5. Recuperar o arquivo
+
+```powershell
+python .\recuperar_arquivo.py
+```
+
+### 6. Executar a simulação de Keylogger
+
+```powershell
+python .\keylogger_simulado.py
+```
+
+Digite os textos solicitados pelo programa e utilize `sair` para finalizar.
+
+O resultado poderá ser consultado no arquivo `entradas_teste.txt`.
 
 ## Testes realizados
 
-Fiz os testes pelo Google Colab.
+Os testes foram executados no Windows PowerShell, utilizando Python 3.13.17 e a biblioteca Cryptography 51.0.1.
 
-Na parte do ransomware, criei um arquivo de teste, criptografei uma cópia e depois consegui recuperar o conteúdo usando a chave salva.
+**Resultados obtidos:**
 
-Na simulação de keylogger, digitei algumas palavras, como "pato" e "ratos", e depois escrevi "sair" para encerrar o programa.
+| Teste | Resultado |
+|---|---|
+| Instalação do Python | Concluído |
+| Criação do ambiente virtual | Concluído |
+| Instalação da Cryptography | Concluído |
+| Execução da criptografia | Sucesso |
+| Preservação do arquivo original | Confirmada |
+| Recuperação do arquivo | Sucesso |
+| Comparação SHA-256 | True |
+| Execução da simulação de Keylogger | Sucesso |
+| Registro dos textos em arquivo | Confirmado |
 
-Em seguida, abri o arquivo `entradas_teste.txt` e conferi se as palavras tinham sido salvas corretamente.
+## Evidências
 
-Os testes funcionaram como esperado. Ainda não testei os arquivos diretamente no meu computador.
+As evidências das execuções estão organizadas na pasta `evidencias`.
+
+As capturas demonstram:
+
+1. Clonagem do repositório pelo Git.
+2. Instalação e verificação do Python.
+3. Criação e ativação do ambiente virtual.
+4. Instalação da biblioteca Cryptography.
+5. Execução da simulação de ransomware.
+6. Recuperação do arquivo e comparação dos hashes.
+7. Execução do Keylogger simulado e registro das entradas.
+
+## Segurança e prevenção
+
+Durante o desenvolvimento também foram estudadas algumas práticas importantes de prevenção contra ameaças digitais:
+
+- Manter o sistema operacional e antivírus atualizados.
+- Evitar abrir links e arquivos de origem desconhecida.
+- Manter o firewall ativado.
+- Realizar backups frequentes dos arquivos importantes.
+- Evitar executar programas desconhecidos.
+- Utilizar senhas fortes e autenticação em dois fatores.
+
+## Objetivo e aprendizado
+
+O principal objetivo foi aplicar conhecimentos iniciais de Python em um contexto de segurança da informação.
+
+O desafio permitiu praticar:
+
+- Manipulação de arquivos com Python.
+- Criptografia e recuperação de dados.
+- Utilização de bibliotecas externas.
+- Criação e utilização de ambientes virtuais.
+- Execução de scripts pelo terminal.
+- Utilização do Git e GitHub.
+- Documentação e registro de evidências técnicas.
+
+Este projeto tem finalidade exclusivamente educacional e foi desenvolvido em ambiente controlado, utilizando dados fictícios.
+
+---
+
+**Projeto desenvolvido como parte do desafio da Digital Innovation One (DIO).**
 
 ## Objetivo
 
