@@ -1,0 +1,17 @@
+EVIDENCIAS — TESTES NO WINDOWS
+
+As capturas foram realizadas durante a execução do projeto no Windows PowerShell 5.1, com Python 3.13.17 e Cryptography 51.0.1.
+
+Arquivos:
+01_clonagem_repositorio.png — clonagem do GitHub e listagem dos arquivos.
+02_python_instalado.png — confirmação da versão do Python.
+03_ambiente_virtual.png — criação e ativação do ambiente virtual.
+04_dependencias.png — instalação da biblioteca Cryptography.
+05_criptografia.png — execução da simulação de criptografia.
+06_recuperacao_sha256.png — recuperação do documento e comparação SHA-256 retornando True.
+07_keylogger_simulado.png — execução do registro manual de textos.
+08_entradas_salvas.png — conteúdo conferido no arquivo entradas_teste.txt.
+
+Privacidade: nas cópias de compartilhamento, o endereço de e-mail visível nos registros de teste foi coberto. Os demais conteúdos foram mantidos. As capturas originais da conversa não foram alteradas.
+
+Observação: as imagens documentam os testes realizados no Windows. A simulação de keylogger solicita entradas manualmente no terminal; não captura globalmente o teclado.

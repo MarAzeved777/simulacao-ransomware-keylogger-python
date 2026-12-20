@@ -17,7 +17,6 @@ if not chave.exists():
 
 senha = chave.read_bytes()
 criptografia = Fernet(senha)
-
 texto = arquivo.read_bytes()
 copia.write_bytes(criptografia.encrypt(texto))
 

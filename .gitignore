@@ -1,0 +1,8 @@
+# Ambiente virtual e cache Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Arquivos gerados durante os testes (incluem chave e dados de execução)
+arquivos_teste/
+entradas_teste.txt

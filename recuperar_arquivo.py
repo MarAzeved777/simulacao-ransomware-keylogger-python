@@ -17,6 +17,5 @@ if arquivo.exists() and chave.exists():
     recuperado.write_bytes(original)
 
     print("Arquivo recuperado com sucesso!")
-
 else:
     print("Arquivos necessarios nao encontrados.")
